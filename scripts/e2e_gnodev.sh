@@ -7,7 +7,7 @@ GNOKEY="${BIN_DIR}/gnokey"
 GNODEV="${BIN_DIR}/gnodev"
 PY_PW="${PY_PW:-/home/kozak/mllm/venv/bin/python}"
 
-NS="g1jg8mtutu9khhfwc4nxmuhcpftf0pajdhfvsqf5"
+NS="g19ur47avyuu8k0avrdr9khcj79lwdaxhjdtpp94"
 PKG_POLICY="gno.land/p/${NS}/steward/policy"
 PKG_STEWARD="gno.land/r/${NS}/steward"
 PKG_AGENT="gno.land/r/${NS}/steward_agent"

@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"gno.land/p/g1jg8mtutu9khhfwc4nxmuhcpftf0pajdhfvsqf5/steward/policy"
+	"gno.land/p/g19ur47avyuu8k0avrdr9khcj79lwdaxhjdtpp94/steward/policy"
 	"gno.land/p/nt/avl/v0"
 	"gno.land/p/nt/seqid/v0"
 )
@@ -58,7 +58,7 @@ func assertPanicsMsg(t *testing.T, substr string, fn func()) {
 	}
 }
 
-var stewardRealmAddr = chain.PackageAddress("gno.land/r/g1jg8mtutu9khhfwc4nxmuhcpftf0pajdhfvsqf5/steward")
+var stewardRealmAddr = chain.PackageAddress("gno.land/r/g19ur47avyuu8k0avrdr9khcj79lwdaxhjdtpp94/steward")
 
 func fundRealm(cur realm, amount int64) {
 	_ = cur

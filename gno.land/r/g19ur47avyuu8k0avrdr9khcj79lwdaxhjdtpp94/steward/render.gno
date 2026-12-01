@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"strings"
 
-	"gno.land/p/g1jg8mtutu9khhfwc4nxmuhcpftf0pajdhfvsqf5/steward/policy"
+	"gno.land/p/g19ur47avyuu8k0avrdr9khcj79lwdaxhjdtpp94/steward/policy"
 	"gno.land/p/moul/md/v0"
 	"gno.land/p/moul/txlink/v0"
 	"gno.land/p/nt/markdown/sanitize/v0"
@@ -33,7 +33,7 @@ func Render(path string) string {
 	return router.Render(path)
 }
 
-const defaultRealmPath = "gno.land/r/g1jg8mtutu9khhfwc4nxmuhcpftf0pajdhfvsqf5/steward"
+const defaultRealmPath = "gno.land/r/g19ur47avyuu8k0avrdr9khcj79lwdaxhjdtpp94/steward"
 
 func realmRelPrefix() string {
 	pkg := unsafe.CurrentRealm().PkgPath()

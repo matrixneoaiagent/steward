@@ -18,13 +18,13 @@ import (
 	"gno.land/p/moul/txlink/v0"
 	"gno.land/p/nt/markdown/sanitize/v0"
 	"gno.land/p/nt/ownable/v0"
-	"gno.land/r/g1jg8mtutu9khhfwc4nxmuhcpftf0pajdhfvsqf5/steward"
+	"gno.land/r/g19ur47avyuu8k0avrdr9khcj79lwdaxhjdtpp94/steward"
 )
 
 const (
-	defaultAdmin    = address("g1jg8mtutu9khhfwc4nxmuhcpftf0pajdhfvsqf5")
-	stewardPkgPath  = "gno.land/r/g1jg8mtutu9khhfwc4nxmuhcpftf0pajdhfvsqf5/steward"
-	agentDefaultPkg = "gno.land/r/g1jg8mtutu9khhfwc4nxmuhcpftf0pajdhfvsqf5/steward_agent"
+	defaultAdmin    = address("g19ur47avyuu8k0avrdr9khcj79lwdaxhjdtpp94")
+	stewardPkgPath  = "gno.land/r/g19ur47avyuu8k0avrdr9khcj79lwdaxhjdtpp94/steward"
+	agentDefaultPkg = "gno.land/r/g19ur47avyuu8k0avrdr9khcj79lwdaxhjdtpp94/steward_agent"
 )
 
 const EventAgentPayout = "StewardAgentPayout"

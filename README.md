@@ -12,6 +12,38 @@
 
 ---
 
+## 🟢 LIVE on `onyx-1` testnet (deployed + exercised)
+
+| | |
+|---|---|
+| Policy package | `gno.land/p/g19ur47avyuu8k0avrdr9khcj79lwdaxhjdtpp94/steward/policy` |
+| Steward realm | `gno.land/r/g19ur47avyuu8k0avrdr9khcj79lwdaxhjdtpp94/steward` |
+| Agent realm | `gno.land/r/g19ur47avyuu8k0avrdr9khcj79lwdaxhjdtpp94/steward_agent` |
+| Dashboard | https://onyx.testnets.gno.land/r/g19ur47avyuu8k0avrdr9khcj79lwdaxhjdtpp94/steward |
+| Audit log | https://onyx.testnets.gno.land/r/g19ur47avyuu8k0avrdr9khcj79lwdaxhjdtpp94/steward:audit |
+| Zero-custody agent | https://onyx.testnets.gno.land/r/g19ur47avyuu8k0avrdr9khcj79lwdaxhjdtpp94/steward_agent |
+
+Real transactions on `onyx-1` (base64 tx hashes as `gnoweb` shows them):
+
+| Action | Block | Tx |
+|---|---:|---|
+| `addpkg` policy (15.6 KB) | 1,544,127 | `gZQs/2EM+x7TS0rtTQC16LF9X5w2J0M0sjc5ofDQqFk=` |
+| `addpkg` steward realm (72 KB) | 1,544,130 | `fTZYiq24OIbAR7iTnKRiL4m3TqLkwMDBtItPEq3sie8=` |
+| `addpkg` steward_agent (13.5 KB) | 1,544,132 | `aS08pf4HBPJFhGFinoXu5YJIomVrG4IAIMQXQ/rRcEY=` |
+| `CreateVault` (1 GNOT deposit, timelock 10) → `StewardVaultCreated` | 1,544,175 | `guT9Fw7xcx3J+xP4CbOUTmB0HsjJFTwGgiCnHT5UBvw=` |
+| `CreateMandate` (max/tx 200k, window 500k/1000 blocks) → `StewardMandateCreated` | 1,544,181 | `3UuxT0bSiuQLqRVLikAbxB+ihq7dubFlY9x3B17SVl4=` |
+| `Spend` 100,000 ugnot under the mandate → `StewardSpendExecuted` | 1,544,184 | `2FO/3L35XDfNUq3LAj73B+6WrHpY6uBka8MX8ycDFA4=` |
+| `CreateEscrow` 200,000 ugnot, SHA-256 spec hash → `StewardEscrowCreated` | 1,544,185 | `rKGnM6J/VCc72gbuLI8r2D3URj1HlIl+UmsIpn+7sR8=` |
+| `steward_agent.Configure(1,1)` → agent bound to the mandate | 1,544,187 | `fF2I4+aVJ03PJH1TuLQiSQezUKe+YMolglkXVXDDuFU=` |
+
+Live state at 2026-12-01T10:10Z: **1 vault, TVL 900,000 ugnot, 1 active mandate, 1 escrow (200,000 locked), 100,000 disbursed** — see
+[`docs/shots-live/live_01_dashboard.png`](docs/shots-live/live_01_dashboard.png),
+[`live_02_vault1.png`](docs/shots-live/live_02_vault1.png),
+[`live_03_audit.png`](docs/shots-live/live_03_audit.png),
+[`live_04_agent.png`](docs/shots-live/live_04_agent.png).
+
+---
+
 ## Live `gnoweb` UI Walkthrough
 
 ### Protocol Dashboard (`/r/<ns>/steward`)
